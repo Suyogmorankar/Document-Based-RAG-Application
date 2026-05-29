@@ -1,0 +1,6 @@
+# .gitignore
+config.json
+__pycache__/
+vectorstore/
+data/
+venv/
